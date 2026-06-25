@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <title>Ocean Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <p class="loader-text">Diving into the deep...</p>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header id="home">
+        <nav class="navbar" id="navbar">
+            <div class="logo">
+                🌊 Ocean Explorer
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#ocean-zones">Zones</a></li>
+                <li><a href="#marine-life">Marine Life</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#footer">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <i class="fa-solid fa-magnifying-glass" id="searchIcon"></i>
+                <i class="fa-solid fa-moon" id="themeToggle"></i>
+                <i class="fa-solid fa-bars" id="menuToggle"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#ocean-zones">Zones</a></li>
+            <li><a href="#marine-life">Marine Life</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <span class="hero-tag">🌊 Explore the Unknown</span>
+            <h1>Ocean Explorer</h1>
+            <h2>Discover the Hidden World Beneath the Waves</h2>
+            <p>
+                Dive into the mysteries of the ocean, explore fascinating marine
+                life, understand ocean zones, and learn how we can protect our
+                blue planet.
+            </p>
+            <div class="hero-buttons">
+                <a href="#ocean-zones" class="btn-primary">Explore Now <i class="fas fa-arrow-right"></i></a>
+                <a href="#about" class="btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/turtle.png" alt="Sea Turtle">
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+   
+<!-- About Section -->
+<div class="section-divider"></div>
+<section id="about" class="reveal">
+    <div class="about-container">
+        <h2>About Our Ocean</h2>
+        <p>
+            Oceans cover more than 71% of the Earth's surface and are home to millions
+            of incredible marine species. They regulate our climate, produce oxygen,
+            and support life across the planet.
+        </p>
+        <div class="about-cards">
+            <div class="card" data-count="71">
+                <span class="card-icon">🌍</span>
+                <h3><span class="count-num">71</span>%</h3>
+                <p>Earth Covered</p>
+            </div>
+            <div class="card" data-count="230000">
+                <span class="card-icon">🐠</span>
+                <h3><span class="count-num">230,000</span>+</h3>
+                <p>Marine Species</p>
+            </div>
+            <div class="card" data-count="5">
+                <span class="card-icon">🌊</span>
+                <h3><span class="count-num">5</span></h3>
+                <p>Ocean Layers</p>
+            </div>
+        </div>
+    </div>
+</section>
+    
+    
+<!-- Marine Life Section -->
+<div class="section-divider"></div>
+<section id="marine-life" class="reveal">
+    <div class="marine-container">
+        <h2>Marine Life</h2>
+        <p>
+            Meet some of the incredible animals that live in our oceans,
+            from playful dolphins to mysterious jellyfish.
+        </p>
+        <div class="marine-cards">
+            <!-- Whale -->
+            <div class="marine-card">
+                <img src="images/whale.jpg" alt="Blue Whale">
+                <h3>Blue Whale</h3>
+                <p>The largest animal ever known to have lived on Earth.</p>
+                <button class="marine-btn" onclick="openModal('Blue Whale', 'The Blue Whale is the largest animal ever known to have lived on Earth. They can reach lengths of up to 30 meters and weigh over 170 tons. Blue whales feed primarily on tiny krill and can consume up to 4 tons per day. These magnificent creatures can live for 80-90 years and their heart alone weighs about 400 pounds.')">Discover</button>
+            </div>
+            <!-- Dolphin -->
+            <div class="marine-card">
+                <img src="images/dolphin.jpg" alt="Dolphin">
+                <h3>Dolphin</h3>
+                <p>Highly intelligent mammals famous for their playful behaviour.</p>
+                <button class="marine-btn" onclick="openModal('Dolphin', 'Dolphins are highly intelligent marine mammals known for their playful behavior and social nature. They communicate using a complex system of clicks, whistles, and body language. Dolphins can recognize themselves in mirrors and have been observed using tools. They live in pods and can swim at speeds up to 60 km/h.')">Discover</button>
+            </div>
+            <!-- Shark -->
+            <div class="marine-card">
+                <img src="images/shark.jpg" alt="Shark">
+                <h3>Shark</h3>
+                <p>Powerful ocean predators that help maintain marine ecosystems.</p>
+                <button class="marine-btn" onclick="openModal('Shark', 'Sharks have been swimming in our oceans for over 400 million years - longer than dinosaurs! There are over 500 species of sharks. They play a crucial role in maintaining healthy ocean ecosystems by keeping prey populations balanced. Sharks have an incredible sense of smell and can detect blood from miles away.')">Discover</button>
+            </div>
+            <!-- Turtle -->
+            <div class="marine-card">
+                <img src="images/turtle-marine.jpg" alt="Sea Turtle">
+                <h3>Sea Turtle</h3>
+                <p>Ancient marine reptiles that travel thousands of kilometres.</p>
+                <button class="marine-btn" onclick="openModal('Sea Turtle', 'Sea turtles are ancient marine reptiles that have existed for over 100 million years. They navigate using Earth\'s magnetic field and return to the same beaches where they were born to lay eggs. Sea turtles can travel thousands of kilometers across oceans. There are 7 species of sea turtles and they can live for 50-100 years.')">Discover</button>
+            </div>
+            <!-- Jellyfish -->
+            <div class="marine-card">
+                <img src="images/jellyfish.jpg" alt="Jellyfish">
+                <h3>Jellyfish</h3>
+                <p>Graceful drifting creatures with beautiful glowing bodies.</p>
+                <button class="marine-btn" onclick="openModal('Jellyfish', 'Jellyfish have been drifting in our oceans for over 500 million years! Some species are bioluminescent and can produce their own light. They have no brain, no heart, and no bones - they are made up of 95% water. There are over 2000 species of jellyfish, ranging from tiny to over 100 feet long.')">Discover</button>
+            </div>
+            <!-- Clownfish -->
+            <div class="marine-card">
+                <img src="images/clownfish.jpg" alt="Clownfish">
+                <h3>Clownfish</h3>
+                <p>Colourful reef fish that live safely among sea anemones.</p>
+                <button class="marine-btn" onclick="openModal('Clownfish', 'Clownfish have a fascinating symbiotic relationship with sea anemones. They are immune to the anemone\'s stinging tentacles and in return, they protect the anemone from predators. Clownfish are born male and can change to female when needed. They live in small groups with a dominant female and can live up to 10 years in the wild.')">Discover</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Ocean Threats Section -->
+  
+<div class="section-divider"></div>
+<section id="ocean-threats" class="reveal">
+    <div class="threat-container">
+        <div class="threat-image">
+            <img src="images/pollution.jpg" alt="Ocean Pollution">
+        </div>
+        <div class="threat-content">
+            <h2>Ocean Threats</h2>
+            <p>
+                Human activities are putting our oceans at risk.
+                Plastic pollution, climate change and overfishing
+                are damaging marine ecosystems around the world.
+            </p>
+            <div class="threat-list">
+                <div class="threat-item" data-threat="plastic">
+                    <span class="threat-icon">♻️</span>
+                    <span class="threat-name">Plastic Pollution</span>
+                    <span class="threat-stats">8 million tons annually</span>
+                </div>
+                <div class="threat-item" data-threat="climate">
+                    <span class="threat-icon">🌡️</span>
+                    <span class="threat-name">Climate Change</span>
+                    <span class="threat-stats">+0.6°C ocean warming</span>
+                </div>
+                <div class="threat-item" data-threat="fishing">
+                    <span class="threat-icon">🎣</span>
+                    <span class="threat-name">Overfishing</span>
+                    <span class="threat-stats">90% of fish stocks depleted</span>
+                </div>
+            </div>
+            <button class="threat-btn" onclick="openModal('Take Action', 'You can help protect our oceans by reducing plastic use, supporting sustainable seafood, reducing carbon footprint, and participating in beach cleanups. Every action counts!')">
+                Take Action
+            </button>
+        </div>
+    </div>
+</section>
+
+    <!-- Gallery Section -->
+    <div class="section-divider"></div>
+    <section id="gallery" class="reveal">
+        <div class="gallery-container">
+            <h2>Ocean Gallery</h2>
+            <p>
+                Explore the breathtaking beauty of the underwater world through these stunning photographs.
+            </p>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery1.jpg" alt="Coral Reef">
+                    <div class="gallery-overlay">
+                        <span>🌊 Coral Reef</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery2.jpg" alt="Sea Turtle">
+                    <div class="gallery-overlay">
+                        <span>🐢 Sea Turtle</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery3.jpg" alt="Dolphins">
+                    <div class="gallery-overlay">
+                        <span>🐬 Dolphins</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery4.jpg" alt="Jellyfish">
+                    <div class="gallery-overlay">
+                        <span>🪼 Jellyfish</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery5.jpg" alt="Clownfish">
+                    <div class="gallery-overlay">
+                        <span>🐠 Clownfish</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(this)">
+                    <img src="images/gallery6.jpg" alt="Deep Ocean">
+                    <div class="gallery-overlay">
+                        <span>🌌 Deep Ocean</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Footer -->
+<div class="section-divider"></div>
+<footer id="footer" class="reveal">
+    <div class="footer-container">
+        <div class="footer-logo">
+            <h2>🌊 Ocean Explorer</h2>
+            <p>
+                Explore the beauty of our oceans, discover amazing marine life,
+                and help protect our blue planet for future generations.
+            </p>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#ocean-zones">Ocean Zones</a></li>
+                <li><a href="#marine-life">Marine Life</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </div>
+       <div class="footer-contact" id="contact">
+    <h3>Contact</h3>
+    <p>📧 oceanexplorer@email.com</p>
+    <p>📍 Colombo, Sri Lanka</p>
+    <p>📞 +94 77 123 4567</p>
+    <div class="footer-newsletter">
+        <h4>Subscribe</h4>
+        <form id="newsletterForm">
+            <input type="email" placeholder="Your Email" id="newsletterEmail" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+</div>
+            
+         
+    <div class="footer-bottom">
+        <p>© 2026 Ocean Explorer | Designed by Sithumini | IAT Department</p>
+    </div>
+</footer>
+
+   <!-- Modal -->
+<div id="infoModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+    </div>
+</div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="Gallery Image">
+            <p id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+
+</html>
